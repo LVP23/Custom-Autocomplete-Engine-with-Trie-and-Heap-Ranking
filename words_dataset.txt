@@ -1,0 +1,27 @@
+
+python,1200
+pytorch,950
+pyramid,700
+pycharm,550
+pygame,300
+programming,1500
+program,1100
+programmer,800
+javascript,1300
+java,1000
+january,200
+apple,900
+application,750
+application development,400
+banana,600
+basketball,500
+computer,1400
+computer science,1000
+coding,1600
+code,1800
+developer,850
+development,700
+database,650
+data science,1250
+design,450
+machine learning,1700
