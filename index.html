@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Autocomplete Engine</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Autocomplete Engine</h1>
+
+        <p class="subtitle">
+            Smart search suggestions using Trie and Max Heap
+        </p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Start typing something..."
+                autocomplete="off"
+            >
+
+            <button id="clearButton">Clear</button>
+        </div>
+
+        <div class="suggestion-area">
+            <h3>Suggestions</h3>
+            <ul id="suggestionsList"></ul>
+        </div>
+
+        <div class="history-area">
+            <h3>Recent Searches</h3>
+            <ul id="historyList"></ul>
+        </div>
+
+        <p id="status"></p>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
